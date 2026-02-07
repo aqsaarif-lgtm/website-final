@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ISLAMIC JAR</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.jpeg" type="image/png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HERO SECTION WITH VIDEO -->
+<!-- Hero Video -->
+<section class="hero">
+    <div class="hero-overlay">
+        <h1>ISLAMIC JAR</h1>
+        <p>Daily reminders for a peaceful heart</p>
+        <p class="sub-tagline">أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ</p>
+    </div>
+  <section class="video-section">
+    <div class="container">
+        <h2 class="section-title">Experience IslamicJar</h2>
+        <div class="video-container">
+           <div class="video-container">
+    <iframe 
+        width="100%" 
+        height="315" 
+        src="https://www.youtube.com/embed/61UpSZf8LAg" 
+        title="Islamic Jar Video"
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+    </iframe>
+</div>
+
+        </div>
+    </div>
+</section>
+
+</section>
+
+
+<!-- PRODUCTS SECTION -->
+<section class="products">
+  <h2>Our Products</h2>
+  <div class="products-grid">
+
+    <!-- Product 1 -->
+    <div class="product-card">
+      <img src="product1.jpg" alt="Islamic Jar">
+      <h3>Islamic Jar Classic</h3>
+      <p class="product-desc">Elegant jar with Islamic verses, perfect for home decor.</p>
+      <p class="price">Rs. 1,999</p>
+      <div class="product-buttons">
+        <button class="add-cart">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card">
+      <img src="product2.jpg" alt="Islamic Jar">
+      <h3>Islamic Jar Gift</h3>
+      <p class="product-desc">Beautiful jar, ideal gift for friends and family.</p>
+      <p class="price">Rs. 749</p>
+      <div class="product-buttons">
+        <button class="add-cart">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card">
+      <img src="product3.jpg" alt="Islamic Jar">
+      <h3>Islamic Jar Deluxe</h3>
+      <p class="product-desc">Premium quality jar for elegant display at home.</p>
+      <p class="price">Rs. 1,499</p>
+      <div class="product-buttons">
+        <button class="add-cart">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+      </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product-card">
+      <img src="product4.jpg" alt="Islamic Jar Mini">
+      <h3>Islamic Jar Mini</h3>
+      <p class="product-desc">Compact jar for small spaces or gifting.</p>
+      <p class="price">Rs. 600</p>
+      <div class="product-buttons">
+        <button class="add-cart">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+      </div>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="product-card">
+      <img src="product5.jpg" alt="Islamic Jar Premium">
+      <h3>Islamic Jar Premium</h3>
+      <p class="product-desc">Luxury jar with intricate design for special occasions.</p>
+      <p class="price">Rs. 1,300</p>
+      <div class="product-buttons">
+        <button class="add-cart">Add to Cart</button>
+        <button class="order-now">Order Now</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CART POPUP -->
+<div id="cart-popup" class="popup">
+  <div class="popup-content">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <button onclick="closeCart()">Close</button>
+  </div>
+</div>
+
+<!-- ORDER FORM POPUP -->
+<div id="order-popup" class="popup">
+  <div class="popup-content">
+    <h2 id="order-product-name">Order Product</h2>
+    <form id="order-form">
+      <input type="text" placeholder="Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="text" placeholder="Address" required>
+      <input type="text" placeholder="Phone" required>
+      <button type="submit">Submit Order</button>
+    </form>
+    <button onclick="closeOrder()">Close</button>
+  </div>
+</div>
+<!-- MINI CART -->
+<div id="mini-cart">
+    <h3>Your Cart</h3>
+    <ul id="mini-cart-items"></ul>
+    <p id="cart-total">Total Items: 0</p>
+    <button onclick="closeMiniCart()">Close</button>
+</div>
+
+</section>
+
+<!-- REVIEWS SECTION -->
+<!-- Reviews Section -->
+<section class="reviews">
+    <div class="container">
+        <h2 class="section-title">What Our Customers Say</h2>
+        <div class="reviews-slider">
+            <div class="review-track">
+                
+                <div class="review-card active">
+                    <p class="review-text">"Islamic Jar mujhe bohot pasand aaya 🎀 Har verse dil ko sukoon deta hai aur moods ke hisaab se perfectly match karta hai. Jab bhi zarurat ho, Allah ke kalaam ki beautiful reminder mil jati hai 💕"</p>
+                    <p class="reviewer-name">— Areeba Gaba</p>
+                </div>
+
+                <div class="review-card">
+                    <p class="review-text">"Islamic Jar ki quality bohot achi hai. Packaging bohot neat aur professional thi. Creativity aur effort clearly nazar aata hai — highly appreciated."</p>
+                    <p class="reviewer-name">— Muhammad Adnan</p>
+                </div>
+
+                <div class="review-card">
+                    <p class="review-text">"Product bohot amazing hai 👏 Simple, meaningful aur dil se pasand aane wali cheez."</p>
+                    <p class="reviewer-name">— Delbia Est</p>
+                </div>
+
+            </div>
+            <div class="slider-dots"></div>
+        </div>
+    </div>
+</section>
+
+
+!<section class="how-to-use">
+    <div class="how-card">
+        <h2>How This Jar Helps Us</h2>
+        <div class="steps">
+            <div class="step">Open this jar and select the strips according to your mood</div>
+            <div class="step">Read the verse that matches your mood.</div>
+            <div class="step">Feel calmness and motivation from the verse</div>
+            <div class="step">Reflect and carry the positive energy throughout your day..</div>
+        </div>
+    </div>
+</section>
+
+<!-- COLOR MEANING / MOOD SECTION -->
+<section class="color-meaning">
+    <h2>Wanna Experience Our Jar? </h2>
+    <h2>Color Meanings</h2>
+    <p>Click on your current mood to see a verse for guidance and peace:</p>
+
+    <div class="color-cards">
+
+        <!-- Card 1: Anxiety -->
+        <div class="color-card">
+            <button data-color="Green" style="background-color: #47e24f;"></button>
+            <p>Anxiety</p>
+        </div>
+
+        <!-- Card 2: Happy -->
+        <div class="color-card">
+            <button data-color="Blue" style="background-color: #3d93f5;"></button>
+            <p>Happy</p>
+        </div>
+
+        <!-- Card 3: Thankful -->
+        <div class="color-card">
+            <button data-color="Yellow" style="background-color: #fac641;"></button>
+            <p>Thankful</p>
+        </div>
+
+        <!-- Card 4: Sad -->
+        <div class="color-card">
+            <button data-color="Red" style="background-color: #f02121;"></button>
+            <p>Sad</p>
+        </div>
+
+        <!-- Card 5: Angry -->
+        <div class="color-card">
+            <button data-color="Purple" style="background-color: #a350d6;"></button>
+            <p>Angry</p>
+        </div>
+
+        <!-- Card 6: Motivated -->
+        <div class="color-card">
+            <button data-color="Pink" style="background-color: #e76595;"></button>
+            <p>Motivated</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- POPUP CARD -->
+<div id="verse-popup" class="popup">
+    <div class="popup-content">
+        <h2 id="verse-title">Mood Verse</h2>
+        <p class="arabic" id="verse-arabic"></p>
+        <p class="english" id="verse-english"></p>
+        <p class="urdu" id="verse-urdu"></p>
+        <button onclick="closeVerse()">Close</button>
+    </div>
+</div>
+
+</section>
+<!-- About IslamicJar Section -->
+<section class="about-jar">
+    <div class="container">
+        <h2>About IslamicJar</h2>
+        <p>
+            IslamicJar is a thoughtfully designed jar filled with carefully selected Quranic verses, duas, and Islamic reminders. 
+            Each jar is color-coded to reflect different moods, helping you connect with Allah and find inspiration every day. 
+            Perfect for personal use or as a meaningful Islamic gift, IslamicJar brings positivity, mindfulness, and spiritual comfort into your daily life🌹✨💖
+        </p>
+        <p>
+            Our mission is to make it easy and beautiful for everyone to remember Allah throughout the day. 
+            With IslamicJar, a small moment each day can bring peace, reflection, and guidance.
+        </p>
+    </div>
+</section>
+
+
+    <!-- Footer Section -->
+<footer class="footer">
+    <div class="container">
+        <h3>IslamicJar</h3>
+        <p>&copy; 2025 IslamicJar. All rights reserved.</p>
+        <p>
+            IslamicJar is created to bring hearts closer to Allah through daily remembrance. 
+            Each jar contains carefully selected Quranic verses, duas, and reminders for different moods and moments in life. 
+            Perfect for personal use or as a heartfelt Islamic gift.
+        </p>
+    </div>
+</footer>
+
+</div>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
